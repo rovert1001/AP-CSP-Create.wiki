@@ -1,3 +1,1 @@
-go to: https://github.com/collab-uniba/socialcde4eclipse/wiki/How-to-import-a-GitHub-project-into-Eclipse
-
-//personal note ^ ^ ^
+Made in part as a personal project and also for my AP Computer Science Principles Create Task.
